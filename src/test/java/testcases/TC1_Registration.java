@@ -29,6 +29,9 @@ public class TC1_Registration extends BaseClass {
 		HomePage homePage = new HomePage(driver);
 		homePage.clickMyAccount();
 		logger.info("Clicked on MyAccount link.");
+//        HomePage homePage = new HomePage(driver);
+//        homePage.clickMyAccount();
+//        logger.info("Clicked on MyAccount link.");
 
 		RegistrationPage registrationPage = homePage.clickRegister();
 		logger.info("Clicked on Register link, navigated to Registration page.");
